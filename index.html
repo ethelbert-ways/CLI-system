@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CLI — Cognitive Learning Interface</title>
-<meta name="description" content="CLI (Cognitive Learning Interface): a calm, all-in-one science learning system with a scientific calculator, logic unit, graph plotter, science library, dictionary and formula sheets. Everything is built in.">
+<meta name="description" content="CLI (Cognitive Learning Interface): a calm, all-in-one learning system with a scientific calculator, logic unit, graph plotter, science library, dictionary and formula sheets. Everything is built in.">
 <meta name="theme-color" content="#1d7480">
 <meta property="og:title" content="CLI — Cognitive Learning Interface">
 <meta property="og:description" content="Learn science, calculate, plot graphs, look up words and formulas — all in one calm place.">
@@ -30,6 +30,7 @@
 <link rel="stylesheet" href="css/graph.css">
 <link rel="stylesheet" href="css/vocab.css">
 <link rel="stylesheet" href="css/formulas.css">
+<link rel="stylesheet" href="css/learn.css">
 </head>
 <body>
 <a class="skip-link" href="#view">Skip to content</a>
@@ -42,6 +43,10 @@
     </a>
     <nav class="nav" id="nav" aria-label="Main"></nav>
     <div class="header-tools">
+      <span class="net-pill" id="net-pill" hidden role="status">Offline</span>
+      <a class="icon-btn" id="study-link" href="#/study" aria-label="My study: progress, notes and tasks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+      </a>
       <button class="search-btn" id="search-open" type="button" aria-label="Search everything">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
         <span class="kbd">Ctrl K</span>
@@ -96,14 +101,24 @@
 <script src="js/data/constants.js"></script>
 <script src="js/data/elements.js"></script>
 <script src="js/data/branches.js"></script>
+<script src="js/data/high-1.js"></script>
+<script src="js/data/taxonomy.js"></script>
+<script src="js/data/reviews.js"></script>
+<script src="js/data/plans.js"></script>
+<script src="js/tax.js"></script>
+<script src="js/workspace.js"></script>
 <script src="js/core.js"></script>
+<script src="js/lesson.js"></script>
 <script src="js/science.js"></script>
+<script src="js/learn.js"></script>
+<script src="js/study.js"></script>
 <script src="js/calculator.js"></script>
 <script src="js/logic.js"></script>
 <script src="js/solver.js"></script>
 <script src="js/graph.js"></script>
 <script src="js/vocab.js"></script>
 <script src="js/formulas.js"></script>
+<script src="js/offline.js"></script>
 <script src="js/boot.js"></script>
 </body>
 </html>

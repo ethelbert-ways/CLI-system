@@ -5,6 +5,7 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var svg = function (inner) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + '</svg>'; };
   var ICON = {
+    learn: svg('<path d="M12 3 2.5 8 12 13l9.5-5z"/><path d="M6 10.5V15c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/><path d="M21.5 8v5"/>'),
     science: svg('<path d="M9 3h6M10 3v6.2L4.6 18.3A2 2 0 0 0 6.3 21h11.4a2 2 0 0 0 1.7-2.7L14 9.2V3"/><path d="M7.5 15h9"/>'),
     calculator: svg('<rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/>'),
     graphics: svg('<path d="M3.5 3.5v17h17"/><path d="M7 15l3.5-4.5 3 2.5L19 7"/>'),
@@ -15,7 +16,7 @@
   };
   CLI.icon = ICON;
   var NAV = [
-    { r: 'science', label: 'Science', tab: 'Science', cls: 'sc1', title: 'Science Library', desc: 'A library of science subjects from high school to PhD level, explained simply with diagrams.' },
+    { r: 'learn', label: 'Learn', tab: 'Learn', cls: 'sc1', title: 'Learn', desc: 'The full knowledge map, from high school to advanced study: tiers, sectors, courses and topics. Lessons come at Low, Normal and High depth, and unwritten topics are clearly marked as planned.' },
     { r: 'calculator', label: 'Arithmetic & Logic', tab: 'Calculator', cls: 'sc6', title: 'Arithmetic & Logic Unit', desc: 'A natural scientific calculator, truth tables, number bases and an equation solver.' },
     { r: 'graphics', label: 'Graphics', tab: 'Graphs', cls: 'sc5', title: 'Graphics System', desc: 'Plot functions, curves and equations to see what a problem really looks like.' },
     { r: 'vocabulary', label: 'Vocabulary', tab: 'Words', cls: 'sc3', title: 'Scientific Vocabulary', desc: 'A science dictionary with plain-language explanations, origins and examples.' },
@@ -65,7 +66,7 @@
     if (current && current.unmount) { try { current.unmount(); } catch (e) { console.error(e); } }
     current = null; currentRoute = p.route;
     var el = $('#view'); el.innerHTML = '';
-    document.querySelectorAll('[data-r]').forEach(function (a) { if (a.dataset.r === p.route) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    document.querySelectorAll('[data-r]').forEach(function (a) { if (a.dataset.r === (p.route === 'science' ? 'learn' : p.route)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     if (!view) { el.innerHTML = '<div class="card empty"><h2>Page not found</h2><p>That page does not exist.</p><a class="btn primary" href="#/">Back to home</a></div>'; document.title = 'Not found — CLI'; return; }
     var nav = NAV.filter(function (n) { return n.r === p.route; })[0];
     document.title = (nav ? nav.title : 'CLI') + ' — CLI';
@@ -85,7 +86,12 @@
   var idx = null, sel = 0, lastFocus = null, results = [];
   function buildIndex() {
     idx = [];
-    CLI.topics.forEach(function (t) { idx.push({ k: 'Topic', t: t.title, s: (CLI.subject(t.subject) || {}).name + ' · ' + (CLI.level(t.level) || {}).short, h: '#/science/' + t.subject + '/' + t.id, x: (t.title + ' ' + t.tagline + ' ' + (t.keywords || []).map(function (k) { return k.w; }).join(' ')).toLowerCase(), w: 0 }); });
+    CLI.topics.forEach(function (t) { idx.push({ k: 'Topic', t: t.title, s: (CLI.subject(t.subject) || {}).name + ' · ' + (CLI.level(t.level) || {}).short, h: CLI.topicHref(t.id), x: (t.title + ' ' + t.tagline + ' ' + (t.keywords || []).map(function (k) { return k.w; }).join(' ')).toLowerCase(), w: 0 }); });
+    CLI.tax.allTopics().forEach(function (n) {
+      if (n.lesson) return;
+      var pth = CLI.tax.path(n.id), where = pth.slice(1, -1).map(function (p) { return p.type === 'sector' || p.type === 'division' ? CLI.tax.nice(p.name) : p.name; }).join(' › ');
+      idx.push({ k: 'Planned', t: n.name, s: where, h: CLI.tax.href(n.id), x: (n.name + ' ' + where).toLowerCase(), w: 6 });
+    });
     CLI.allVocab().forEach(function (v) { idx.push({ k: 'Word', t: v.w, s: v.def.length > 90 ? v.def.slice(0, 88) + '…' : v.def, h: '#/vocabulary/' + encodeURIComponent(v.w), x: (v.w + ' ' + v.def + ' ' + (v.simple || '')).toLowerCase(), w: 1 }); });
     CLI.formulas.forEach(function (f) { idx.push({ k: 'Formula', t: f.name, s: (CLI.subject(f.subject) || {}).name + ' · ' + f.topic, h: '#/formulas/equations/' + f.id, x: (f.name + ' ' + f.topic).toLowerCase(), w: 2 }); });
     CLI.elements.forEach(function (e) { idx.push({ k: 'Element', t: e.name + ' (' + e.sym + ')', s: 'Atomic number ' + e.z, h: '#/formulas/periodic/' + e.sym, x: (e.name + ' ' + e.sym + ' ' + e.z).toLowerCase(), w: 3 }); });
@@ -142,12 +148,12 @@
   CLI.views.home = {
     mount: function (el) {
       var wod = CLI.wordOfDay(), last = CLI.store.get('last', null);
-      var stats = [[CLI.topics.length, 'lessons'], [CLI.vocab.length, 'science words'], [CLI.formulas.length, 'formulas'], [CLI.elements.length || 118, 'elements']];
+      var stats = [[CLI.tax.allTopics().length, 'topics in the map'], [CLI.topics.length, 'lessons written'], [CLI.vocab.length, 'science words'], [CLI.formulas.length, 'formulas']];
       el.innerHTML =
         '<section class="hero"><div class="hero-card"><div>' +
         '<h1><span>C</span>ognitive <span>L</span>earning <span>I</span>nterface</h1>' +
         '<p class="lead">Learn science, calculate, plot graphs and look things up in one calm place. Every lesson, word and formula is built right into this site: no accounts, no AI, nothing to install.</p>' +
-        '<div class="cta"><a class="btn primary" href="#/science">Start learning</a><a class="btn" href="#/calculator">Open the calculator</a></div></div>' +
+        '<div class="cta"><a class="btn primary" href="#/learn">Start learning</a><a class="btn" href="#/calculator">Open the calculator</a></div></div>' +
         '<div class="stats">' + stats.map(function (s) { return '<div class="stat"><b>' + s[0] + '</b><span>' + s[1] + '</span></div>'; }).join('') + '</div></div></section>' +
         '<section class="features" aria-label="Features">' + NAV.map(function (n) {
           return '<a class="feature ' + n.cls + '" href="#/' + n.r + '"><span class="ico">' + ICON[n.r] + '</span><h3>' + n.title + '</h3><p>' + n.desc + '</p><span class="go">Open →</span></a>';
@@ -155,7 +161,7 @@
         '<section class="home-split">' +
         (wod ? '<div class="card wotd"><span class="badge plain">Word of the day</span><div class="word">' + esc(wod.w) + '</div><div class="pron">' + esc(wod.pron || '') + ' · ' + esc(wod.pos || '') + '</div><p>' + esc(wod.simple || wod.def) + '</p><a class="btn sm" href="#/vocabulary/' + encodeURIComponent(wod.w) + '">Read the full entry</a></div>' : '') +
         '<div class="card"><span class="badge plain">Keep going</span><h3 style="margin-top:8px">' + (last ? esc(last.title) : 'Pick a subject') + '</h3><p class="muted">' + (last ? 'Continue the lesson you were reading.' : 'Physics, chemistry, biology, mathematics, earth &amp; space and computing are waiting.') + '</p>' +
-        (last ? '<a class="btn sm primary" href="#/science/' + last.subject + '/' + last.id + '">Continue</a> ' : '') + '<a class="btn sm" href="#/science">Browse the library</a></div>' +
+        (last ? '<a class="btn sm primary" href="' + CLI.topicHref(last.id) + '">Continue</a> ' : '') + '<a class="btn sm" href="#/learn">Browse the map</a></div>' +
         '</section>';
     }
   };

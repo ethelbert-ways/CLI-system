@@ -1,0 +1,33 @@
+{
+  "_note": "Where each existing CLI lesson sits in the master map. 'match' = a topic already listed in the map. 'extras' = topics the owner asked to be placed as part of the map (approved 2026-12-08); they are added at the END of the named course and flagged extra:true so the original 336 topics stay distinguishable.",
+  "match": {
+    "newtons-laws":              { "division": "1.2.3", "topic": "Newton’s Three Laws" },
+    "electric-circuits":         { "division": "1.2.3", "topic": "Ohm’s Law & Series/Parallel Circuits" },
+    "special-relativity":        { "division": "2.1.2", "topic": "Special Relativity" },
+    "quantum-mechanics-basics":  { "division": "2.1.2", "topic": "Wave-Particle Duality" },
+    "dark-matter-dark-energy":   { "division": "3.4.2", "topic": "Dark Energy Models" },
+    "atoms-periodic-table":      { "division": "1.2.2", "topic": "Periodic Table Trends" },
+    "acids-bases-ph":            { "division": "1.2.2", "topic": "Acids, Bases & pH Scale" },
+    "organic-reaction-mechanisms": { "division": "2.1.3", "topic": "Reaction Mechanisms (SN1, SN2, E1, E2)" },
+    "cells-and-organelles":      { "division": "1.2.1", "topic": "Cell Organelles & Membranes" },
+    "dna-protein-synthesis":     { "division": "1.2.1", "topic": "DNA Structure & Protein Synthesis" },
+    "crispr-gene-editing":       { "division": "3.2.1", "topic": "CRISPR-Cas9/Cas13 Prime Editing" },
+    "quadratics-parabolas":      { "division": "1.1.1", "topic": "Factoring & Quadratic Formula" },
+    "plate-tectonics":           { "division": "1.2.4", "topic": "Plate Tectonics & Rock Cycle" },
+    "earths-interior-seismology": { "division": "2.1.4", "topic": "Seismology & Earth Interior" },
+    "climate-tipping-points":    { "division": "3.3.1", "topic": "Radiative Forcing & Tipping Points" },
+    "binary-logic-gates":        { "division": "1.5.1", "topic": "Binary & Hexadecimal Logic" },
+    "algorithms-big-o":          { "division": "2.3.1", "topic": "Big-O Complexity" },
+    "neural-networks-basics":    { "division": "2.3.2", "topic": "Neural Networks & Backpropagation" }
+  },
+  "extras": {
+    "greenhouse-effect-climate": { "division": "2.1.4", "course": "Structural Geology, Geophysics & Oceanography" },
+    "derivatives-calculus":      { "division": "2.1.1", "course": "Multivariable Calculus & Differential Equations" },
+    "chemical-equilibrium":      { "division": "2.1.3", "course": "Organic & Physical Chemistry" },
+    "eigenvalues-eigenvectors":  { "division": "2.1.1", "course": "Multivariable Calculus & Differential Equations" },
+    "primes-riemann-hypothesis": { "division": "2.1.1", "course": "Abstract Algebra & Real Analysis" },
+    "p-vs-np":                   { "division": "2.3.1", "course": "Data Structures, Algorithms & Operating Systems" },
+    "origin-of-life":            { "division": "3.2.1", "course": "CRISPR Therapeutics & De Novo Genetic Circuit Design" },
+    "battery-materials-frontier": { "division": "3.4.1", "course": "Condensed Matter Physics, Metamaterials & Plasmonics" }
+  }
+}

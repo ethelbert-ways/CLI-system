@@ -24,3 +24,9 @@ Edit `data/vocab-updates.json` and redeploy (or push to Git). Add entries to the
 
 ## Adding lessons, formulas and constants
 Content lives in `js/data/`. The author guide is in `tools/CONTENT_SPEC.md`. Run `node tools/validate.js js/data/*.js` to check any changes.
+
+## Learn section and knowledge map
+
+The site now opens on **Learn**: Tier 1 (High School), Tier 2 (College), Tier 3 (Advanced) with sectors, divisions, courses, topics and worksheets taken from the owner's master map. Topics without a written lesson are clearly marked *Planned*. See `tools/docs/LEARN-ARCHITECTURE.md`.
+
+After changing any site file run `node tools/build-sw.js` so the offline cache updates, and `node tools/content-report.js` to check the knowledge graph.

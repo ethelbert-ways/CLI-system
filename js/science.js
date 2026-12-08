@@ -5,7 +5,11 @@
   var LV = { hs: 0, college: 1, advanced: 2, phd: 3 };
 
   function arr(x) { return x == null ? [] : Array.isArray(x) ? x : [x]; }
-  function learned() { return CLI.store.get('learned', {}); }
+  function learned() {
+    var m = {};
+    CLI.topics.forEach(function (t) { var tid = CLI.tax.topicOf(t.id); if (tid && CLI.ws.prog.get(tid) === 'done') m[t.id] = 1; });
+    return m;
+  }
   function topicsOf(sid) {
     return CLI.topics.map(function (t, i) { return { t: t, i: i }; })
       .filter(function (o) { return o.t.subject === sid; })
@@ -89,59 +93,15 @@
     draw();
   }
 
-  /* ---------- lesson ---------- */
+  /* ---------- lesson (rendered by lesson.js; progress is shared with the Learn view) ---------- */
   function lesson(el, sid, id) {
     var t = CLI.topics.filter(function (x) { return x.id === id && x.subject === sid; })[0], s = CLI.subject(sid);
     if (!t || !s) { el.innerHTML = '<div class="card empty"><h2>Lesson not found</h2><a class="btn primary" href="#/science">Back to the library</a></div>'; return; }
-    CLI.store.set('last', { subject: sid, id: id, title: t.title });
-    document.title = t.title + ' — CLI';
     var list = topicsOf(sid), ix = list.indexOf(t), prev = list[ix - 1], next = list[ix + 1];
-    var vocab = CLI.allVocab(), vmap = {}; vocab.forEach(function (v) { vmap[v.w.toLowerCase()] = v; });
-    var hero = heroOf(t), extraHero = !t.diagram && arr(t.diagrams).length > 1 ? arr(t.diagrams).slice(1) : [];
-    var secDiagrams = 0;
-    var body = arr(t.sections).map(function (sec, i) {
-      var h = '<section class="les-sec" id="sec-' + i + '"><h2>' + esc(sec.h) + '</h2>';
-      arr(sec.p).forEach(function (p) { h += '<p>' + rich(p) + '</p>'; });
-      if (sec.list) h += '<ul>' + arr(sec.list).map(function (x) { return '<li>' + rich(x) + '</li>'; }).join('') + '</ul>';
-      if (sec.steps) h += '<ol>' + arr(sec.steps).map(function (x) { return '<li>' + rich(x) + '</li>'; }).join('') + '</ol>';
-      if (sec.diagram) h += '<div class="card flat diagram-card">' + diagramHTML(sec.diagram) + '</div>';
-      else if (extraHero[secDiagrams] && i > 0) { h += '<div class="card flat diagram-card">' + diagramHTML(extraHero[secDiagrams]) + '</div>'; secDiagrams++; }
-      return h + '</section>';
-    }).join('');
-    while (extraHero[secDiagrams]) { body += '<div class="card flat diagram-card">' + diagramHTML(extraHero[secDiagrams]) + '</div>'; secDiagrams++; }
-    var kws = arr(t.keywords), fs = arr(t.formulas);
-    el.innerHTML = crumbs([{ t: 'Science', h: '#/science' }, { t: s.name, h: '#/science/' + sid }, { t: t.title }]) +
-      '<article class="lesson sc' + s.c + '">' +
-      '<header class="les-head"><div class="chips"><span class="badge">' + esc(s.name) + '</span><span class="badge plain">' + esc((CLI.level(t.level) || {}).name || t.level) + '</span><span class="badge plain">' + mins(t) + ' min read</span></div>' +
-      '<h1>' + esc(t.title) + '</h1><p class="lead">' + esc(t.tagline || '') + '</p>' +
-      '<button type="button" class="btn sm learned-btn" aria-pressed="false"></button></header>' +
-      '<div class="les-grid"><div class="les-main">' +
-      '<div class="simple-box"><span class="badge">In simple words</span><p>' + rich(t.simple) + '</p>' + (t.analogy ? '<p class="analogy"><strong>Think of it like this:</strong> ' + rich(t.analogy) + '</p>' : '') + '</div>' +
-      (hero ? '<div class="card flat diagram-card hero-diagram">' + diagramHTML(hero) + '</div>' : '') +
-      body +
-      (kws.length ? '<section class="les-sec" id="sec-kw"><h2>Key words</h2><div class="chips" id="kw-chips">' + kws.map(function (k, i) { return '<button type="button" class="chip" data-k="' + i + '" aria-expanded="false">' + esc(k.w) + '</button>'; }).join('') + '</div><div class="kw-panel" id="kw-panel" aria-live="polite">Tap a word to see what it means.</div></section>' : '') +
-      (fs.length ? '<section class="les-sec" id="sec-f"><h2>Formulas</h2><div class="f-list">' + fs.map(function (f) { return '<div class="f-item"><div class="f-name">' + esc(f.name) + '</div><div class="f-tex">' + CLI.tex(f.tex) + '</div>' + (f.note ? '<div class="muted">' + rich(f.note) + '</div>' : '') + '</div>'; }).join('') + '</div></section>' : '') +
-      (arr(t.key).length ? '<section class="les-sec callout" id="sec-key"><h2>Remember</h2><ul>' + arr(t.key).map(function (k) { return '<li>' + rich(k) + '</li>'; }).join('') + '</ul></section>' : '') +
-      (arr(t.check).length ? '<section class="les-sec" id="sec-check"><h2>Check yourself</h2>' + arr(t.check).map(function (c) { return '<details class="qa"><summary>' + rich(c.q) + '</summary><p>' + rich(c.a) + '</p></details>'; }).join('') + '</section>' : '') +
-      (t.fun ? '<section class="les-sec fun"><span class="badge">Did you know?</span><p>' + rich(t.fun) + '</p></section>' : '') +
-      '<nav class="les-nav" aria-label="Lessons">' + (prev ? '<a class="btn" href="#/science/' + sid + '/' + prev.id + '">← ' + esc(prev.title) + '</a>' : '<span></span>') + (next ? '<a class="btn primary" href="#/science/' + sid + '/' + next.id + '">' + esc(next.title) + ' →</a>' : '<a class="btn" href="#/science/' + sid + '">All ' + esc(s.name) + ' lessons</a>') + '</nav>' +
-      '</div>' +
-      '<aside class="les-toc" aria-label="On this page"><div class="card flat"><h3>On this page</h3><ul>' +
-      arr(t.sections).map(function (sec, i) { return '<li><button type="button" class="toc-link" data-t="sec-' + i + '">' + esc(sec.h) + '</button></li>'; }).join('') +
-      (kws.length ? '<li><button type="button" class="toc-link" data-t="sec-kw">Key words</button></li>' : '') + (fs.length ? '<li><button type="button" class="toc-link" data-t="sec-f">Formulas</button></li>' : '') + (arr(t.check).length ? '<li><button type="button" class="toc-link" data-t="sec-check">Check yourself</button></li>' : '') +
-      '</ul></div></aside></div></article>';
-
-    var lb = el.querySelector('.learned-btn');
-    function paintLearned() { var on = !!learned()[id]; lb.setAttribute('aria-pressed', on); lb.textContent = on ? '✓ Marked as learned' : 'Mark as learned'; lb.classList.toggle('primary', on); }
-    lb.addEventListener('click', function () { var L = learned(); if (L[id]) delete L[id]; else L[id] = 1; CLI.store.set('learned', L); paintLearned(); });
-    paintLearned();
-    el.querySelectorAll('.toc-link').forEach(function (b) { b.addEventListener('click', function () { var x = el.querySelector('#' + b.dataset.t); if (x) x.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); });
-    var panel = el.querySelector('#kw-panel');
-    if (panel) el.querySelector('#kw-chips').addEventListener('click', function (e) {
-      var b = e.target.closest('button[data-k]'); if (!b) return;
-      el.querySelectorAll('#kw-chips .chip').forEach(function (c) { c.setAttribute('aria-pressed', c === b); c.setAttribute('aria-expanded', c === b); });
-      var k = kws[+b.dataset.k], v = vmap[k.w.toLowerCase()];
-      panel.innerHTML = '<strong>' + esc(k.w) + '</strong> — ' + rich(k.d) + (v ? ' <a href="#/vocabulary/' + encodeURIComponent(v.w) + '">Open in the dictionary →</a>' : '');
+    var link = function (x) { return { t: x.title, h: '#/science/' + sid + '/' + x.id }; };
+    CLI.renderLesson(el, t, {
+      crumbs: [{ t: 'Science', h: '#/science' }, { t: s.name, h: '#/science/' + sid }, { t: t.title }],
+      prev: prev ? link(prev) : null, next: next ? link(next) : null, up: { t: 'All ' + s.name + ' lessons', h: '#/science/' + sid }
     });
   }
 

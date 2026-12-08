@@ -5,5 +5,19 @@
   "display": "standalone",
   "background_color": "#f3f6f7",
   "theme_color": "#1d7480",
-  "icons": [{ "src": "favicon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./",
+  "scope": "./",
+  "description": "A calm, offline learning system: knowledge map, calculator, graphs, dictionary and formulas.",
+  "categories": [
+    "education"
+  ],
+  "orientation": "any"
 }
