@@ -93,9 +93,5 @@
       ]
     }
   ],
-  "functions": {
-    "api/**/*.mjs": {
-      "includeFiles": "{lib/**,js/data/plans.js,js/data/business.js,js/entitlements.js,migrations/**,tools/**}"
-    }
-  }
+  "outputDirectory": "/public"
 }
