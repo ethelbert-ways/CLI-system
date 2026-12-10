@@ -8,8 +8,29 @@
   function paintNet() { if (pill) pill.hidden = navigator.onLine !== false; }
   window.addEventListener('online', paintNet); window.addEventListener('offline', paintNet); paintNet();
 
+  /* Updates: a new offline copy waits in the background. The learner chooses when to reload, so nothing changes under them mid-lesson. */
+  function updateBar(worker) {
+    if (document.getElementById('update-bar')) return;
+    var bar = document.createElement('div'); bar.id = 'update-bar'; bar.className = 'install-bar'; bar.setAttribute('role', 'status');
+    bar.innerHTML = '<p><strong>A new version of CLI is ready.</strong> Reload to use it. Your progress and notes are not affected.</p><div class="chips"><button type="button" class="btn primary sm" id="update-go">Reload now</button><button type="button" class="btn sm" id="update-later">Later</button></div>';
+    document.body.appendChild(bar);
+    bar.querySelector('#update-go').addEventListener('click', function () { worker.postMessage({ type: 'SKIP_WAITING' }); });
+    bar.querySelector('#update-later').addEventListener('click', function () { bar.remove(); });
+  }
   if (supported) window.addEventListener('load', function () {
-    navigator.serviceWorker.register('sw.js').catch(function (e) { console.warn('Offline copy could not be set up:', e && e.message); });
+    var reloading = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function () { if (reloading || !hadController) return; reloading = true; location.reload(); });
+    var hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js').then(function (reg) {
+      if (!reg) return;
+      if (reg.waiting && navigator.serviceWorker.controller) updateBar(reg.waiting);
+      reg.addEventListener('updatefound', function () {
+        var w = reg.installing; if (!w) return;
+        w.addEventListener('statechange', function () { if (w.state === 'installed' && navigator.serviceWorker.controller) updateBar(w); });
+      });
+      /* look for a new version when the app is opened again */
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') reg.update().catch(function () {}); });
+    }).catch(function (e) { console.warn('Offline copy could not be set up:', e && e.message); });
   });
 
   function mb(n) { return n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB'; }

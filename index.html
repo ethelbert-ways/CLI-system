@@ -10,7 +10,7 @@
 <meta property="og:description" content="Learn science, calculate, plot graphs, look up words and formulas — all in one calm place.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="manifest" href="site.webmanifest">
 <script>
 /* apply saved/system theme before first paint (no flash) */
@@ -31,6 +31,7 @@
 <link rel="stylesheet" href="css/vocab.css">
 <link rel="stylesheet" href="css/formulas.css">
 <link rel="stylesheet" href="css/learn.css">
+<link rel="stylesheet" href="css/account.css">
 </head>
 <body>
 <a class="skip-link" href="#view">Skip to content</a>
@@ -46,6 +47,10 @@
       <span class="net-pill" id="net-pill" hidden role="status">Offline</span>
       <a class="icon-btn" id="study-link" href="#/study" aria-label="My study: progress, notes and tasks">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+      </a>
+      <a class="sync-pill" id="sync-pill" href="#/account" hidden></a>
+      <a class="icon-btn" id="account-link" href="#/account" aria-label="Account, plan and sync">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.6 3.8-5.6 7.5-5.6s6.7 2 7.5 5.6"/></svg>
       </a>
       <button class="search-btn" id="search-open" type="button" aria-label="Search everything">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
@@ -69,6 +74,9 @@
       Check out my portfolio
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
     </a>
+    <nav class="footer-links" aria-label="Legal and help">
+      <a href="legal/terms.html">Terms</a><a href="legal/privacy.html">Privacy</a><a href="legal/refunds.html">Refunds &amp; cancellation</a><a href="legal/acceptable-use.html">Acceptable use</a><a href="legal/disclaimer.html">Educational disclaimer</a><a href="legal/cookies.html">Cookies &amp; local storage</a><a href="legal/app-terms.html">App terms</a><a href="pricing.html">Pricing &amp; plans</a><a href="support.html">Support</a><a href="download.html">Get the app</a>
+    </nav>
     <small>© <span id="year">2026</span> CLI · Cognitive Learning Interface</small>
   </div>
 </footer>
@@ -105,6 +113,8 @@
 <script src="js/data/taxonomy.js"></script>
 <script src="js/data/reviews.js"></script>
 <script src="js/data/plans.js"></script>
+<script src="js/data/business.js"></script>
+<script src="js/entitlements.js"></script>
 <script src="js/tax.js"></script>
 <script src="js/workspace.js"></script>
 <script src="js/core.js"></script>
@@ -112,6 +122,11 @@
 <script src="js/science.js"></script>
 <script src="js/learn.js"></script>
 <script src="js/study.js"></script>
+<script src="js/idb.js"></script>
+<script src="js/sync.js"></script>
+<script src="js/api.js"></script>
+<script src="js/sync-glue.js"></script>
+<script src="js/account.js"></script>
 <script src="js/calculator.js"></script>
 <script src="js/logic.js"></script>
 <script src="js/solver.js"></script>

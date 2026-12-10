@@ -78,6 +78,13 @@
       });
     }
     draw();
+    /* a sync from another device changed local data: refresh, unless the learner is typing */
+    off = function () {
+      var a = document.activeElement; if (a && el.contains(a) && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return;
+      tasks = S.get('tasks', []); draw();
+    };
+    document.addEventListener('cli:synced', off);
   }
-  CLI.views.study = { mount: mount, unmount: function () { } };
+  var off = null;
+  CLI.views.study = { mount: mount, unmount: function () { if (off) { document.removeEventListener('cli:synced', off); off = null; } } };
 })();

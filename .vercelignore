@@ -1,2 +1,9 @@
 tools/
-README.md
+tests/
+migrations/
+docs/
+android/
+config/
+*.md
+.env*
+e2e-out/

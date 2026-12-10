@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cookie and Local Storage Notice — CLI</title>
+<meta name="description" content="What CLI stores in your browser, and why.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d7480">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="manifest" href="../site.webmanifest">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('cli.theme')||'null');if(t!=='light'&&t!=='dark')t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/learn.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="app-header"><div class="wrap">
+  <a class="brand" href="../index.html" aria-label="CLI home"><img src="../favicon.png" alt="" width="34" height="34"><span><span class="brand-name">CLI</span><span class="brand-sub">Cognitive Learning Interface</span></span></a>
+  <nav class="page-nav" aria-label="Site"><a href="../index.html#/learn">Learn</a><a href="../pricing.html">Pricing</a><a href="../support.html">Support</a><a href="../download.html">Download</a><a href="../index.html#/account">Account</a></nav>
+</div></header>
+<div class="draft-banner" role="note"><strong>DRAFT – not final.</strong> This page contains placeholders in <mark class="ph">[BRACKETS]</mark> that the business owner must fill in, and it has not been reviewed by a qualified legal adviser. 24 required detail(s) still placeholders; no recorded legal review; policy versions are still marked draft. Do not rely on it as a final policy.</div>
+<main id="main" class="wrap page doc" tabindex="-1">
+<h1>Cookie and Local Storage Notice</h1><p class="doc-meta">Version 0.1-draft · Effective <mark class="ph" title="Owner must replace this placeholder">[EFFECTIVE DATE]</mark> · <a href="index.html">All policies</a></p>
+
+<p>Version 0.1-draft. CLI uses a small amount of storage in your browser. We do <strong>not</strong> use advertising or analytics cookies or trackers, so there is no cookie banner to accept.</p>
+<table><thead><tr><th>Item</th><th>Where</th><th>Purpose</th><th>Needed?</th></tr></thead><tbody>
+<tr><td><code>cli_session</code></td><td>Cookie (HttpOnly, SameSite=Lax, set only when you sign in)</td><td>Keeps you signed in on this device</td><td>Strictly necessary for signed-in features</td></tr>
+<tr><td><code>cli.*</code> (theme, progress, bookmarks, notes, tasks, calculator and graph settings, recent topics)</td><td>Local Storage</td><td>Remembers your preferences and study data on this device</td><td>Needed for the features you use</td></tr>
+<tr><td><code>cli-local</code></td><td>IndexedDB</td><td>Queue of changes waiting to sync, the last synced copy, open sync conflicts, and the last confirmed plan (so the app can show it offline)</td><td>Only when signed in</td></tr>
+<tr><td><code>cli-*</code> caches</td><td>Cache Storage (service worker)</td><td>Stores the app so it opens and works offline</td><td>Optional; you can remove it on the My study page</td></tr></tbody></table>
+<p>None of these store passwords or payment card details. When you open checkout, Paddle's script runs and may set its own cookies; those are described in Paddle's own notices. You can clear any of the items above in your browser settings; signing in again restores synced data from your account.</p>
+<p class="doc-note muted small">This text is a plain-language draft prepared for the business owner. It is not legal advice and has not been checked by a lawyer. It does not guarantee approval by any payment provider.</p>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <nav class="legal-links" aria-label="Legal and help"><a href="../legal/terms.html">Terms</a><a href="../legal/privacy.html">Privacy</a><a href="../legal/refunds.html">Refunds & cancellation</a><a href="../pricing.html">Pricing & plans</a><a href="../support.html">Support</a><a href="../legal/acceptable-use.html">Acceptable use</a><a href="../legal/disclaimer.html">Educational disclaimer</a><a href="../legal/cookies.html">Cookies & storage</a><a href="../legal/app-terms.html">App terms</a><a href="../download.html">Download & install</a></nav>
+  <small>© 2026 <mark class="ph" title="Owner must replace this placeholder">[LEGAL BUSINESS NAME]</mark> · CLI · Cognitive Learning Interface · <a href="../index.html">Back to CLI</a></small>
+</div></footer>
+
+</body>
+</html>
