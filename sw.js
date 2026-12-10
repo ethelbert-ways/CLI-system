@@ -1,10 +1,11 @@
 /* CLI service worker: keeps the whole site available offline.
    GENERATED into /sw.js by tools/build-sw.js (version = hash of every file, so updates arrive automatically).
    Learning content lives in the site files, so nothing here talks to any other server. */
-const VERSION = '51c65fc6c9';
+const VERSION = '8331a9306d';
 const CACHE = 'cli-' + VERSION;
 const FILES = [
  "./",
+ ".claude/settings.local.json",
  "css/account.css",
  "css/calculator.css",
  "css/content.css",
