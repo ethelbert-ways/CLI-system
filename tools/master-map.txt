@@ -1,0 +1,344 @@
+TIER 1: HIGH SCHOOL LEVEL (Foundational Literacy & General Cognitive Fluency)
+  SECTOR 1.1: MATHEMATICS & LOGIC
+    DIVISION 1.1.1: Algebra & Functions
+      COURSE: Linear Algebra Foundations
+        TOPICS: Real Number Systems | Linear Equations & Inequalities | Slope & Rate of Change | Systems of Equations | Matrix Basics
+        WORKSHEETS: [WS] Multi-Step Equation Solver | [WS] Graphing Linear Systems Lab
+      COURSE: Polynomials, Quadratics & Exponentials
+        TOPICS: Factoring & Quadratic Formula | Complex Numbers | Rational Expressions | Exponential Growth/Decay | Logarithms
+        WORKSHEETS: [WS] Parabola Vertex & Root Analysis | [WS] Compound Growth Curve Modeling
+    DIVISION 1.1.2: Geometry & Trigonometry
+      COURSE: Euclidean & Coordinate Geometry
+        TOPICS: Proofs & Logic | Congruence & Similarity | Triangles & Polygons | Circle Theorems | 3D Surface Area & Volume
+        WORKSHEETS: [WS] Two-Column Geometric Proof Drill | [WS] 3D Solid Mensuration Sheet
+      COURSE: Trigonometric Functions & Identities
+        TOPICS: Right Triangle Trig (SOH-CAH-TOA) | Unit Circle & Radian Measure | Law of Sines & Cosines | Trigonometric Identities
+        WORKSHEETS: [WS] Unit Circle Mapping Exercise | [WS] Wave Amplitude & Period Graphing
+    DIVISION 1.1.3: Pre-Calculus, Statistics & Discrete Logic
+      COURSE: Introductory Statistics & Probability
+        TOPICS: Mean, Median, Mode & Standard Deviation | Normal Distribution | Permutations & Combinations | Conditional Probability
+        WORKSHEETS: [WS] Bell Curve Z-Score Calculator | [WS] Real-World Probability Scenarios
+      COURSE: Pre-Calculus & Limits
+        TOPICS: Vectors & Parametric Equations | Conic Sections | Sequences & Series | Introduction to Limits & Continuity
+        WORKSHEETS: [WS] Conic Section Classification | [WS] Limit Evaluation Practice
+  SECTOR 1.2: INTEGRATED NATURAL SCIENCES
+    DIVISION 1.2.1: General Biology
+      COURSE: Cellular & Molecular Biology
+        TOPICS: Cell Organelles & Membranes | Mitosis & Meiosis | Photosynthesis & Cellular Respiration | DNA Structure & Protein Synthesis
+        WORKSHEETS: [WS] Cell Cycle Phase Identification | [WS] Transcription & Translation Codon Wheel
+      COURSE: Ecology, Evolution & Human Systems
+        TOPICS: Mendelian Genetics | Natural Selection & Speciation | Ecosystems & Food Webs | Human Organ Systems Overview
+        WORKSHEETS: [WS] Punnett Square Inheritance Lab | [WS] Trophic Energy Pyramid Audit
+    DIVISION 1.2.2: General Chemistry
+      COURSE: Atomic Structure & Chemical Bonding
+        TOPICS: Periodic Table Trends | Ionic, Covalent & Metallic Bonds | Lewis Dot Structures | VSEPR Molecular Geometry
+        WORKSHEETS: [WS] Electron Configuration Drill | [WS] Molecular Shape Modeling Sheet
+      COURSE: Stoichiometry & Chemical Reactions
+        TOPICS: Balancing Equations | Mole Concept & Molar Mass | Acids, Bases & pH Scale | Thermochemistry & Reaction Rates
+        WORKSHEETS: [WS] Limiting Reactant Calculation Set | [WS] Titration & pH Neutralization Lab
+    DIVISION 1.2.3: General Physics
+      COURSE: Classical Mechanics & Waves
+        TOPICS: 1D & 2D Kinematics | Newton’s Three Laws | Momentum & Collisions | Work, Energy & Power | Sound & Light Waves
+        WORKSHEETS: [WS] Free-Body Force Diagram Sheet | [WS] Projectile Motion & Snell's Law Problems
+      COURSE: Electricity & Magnetism Basics
+        TOPICS: Electrostatics & Coulomb’s Law | Ohm’s Law & Series/Parallel Circuits | Magnetic Fields & Electromagnets
+        WORKSHEETS: [WS] DC Circuit Resistance & Current Solver | [WS] Magnetic Field Line Mapping
+    DIVISION 1.2.4: Earth & Space Science
+      COURSE: Geology, Meteorology & Astronomy
+        TOPICS: Plate Tectonics & Rock Cycle | Atmospheric Layers & Weather Systems | Ocean Currents | Solar System & Stellar Evolution
+        WORKSHEETS: [WS] Seismic Wave Epicenter Triangulation | [WS] HR Diagram Star Classification
+  SECTOR 1.3: LANGUAGES & LITERATURE
+    DIVISION 1.3.1: Primary Language & Composition
+      COURSE: Grammar, Rhetoric & Analytical Writing
+        TOPICS: Syntax & Advanced Grammar | Thesis Formulation | Argumentative & Expository Essays | Research Citation & Synthesis
+        WORKSHEETS: [WS] Rhetorical Fallacy Detection | [WS] Structured Essay Outline Builder
+    DIVISION 1.3.2: World Literature & World Languages
+      COURSE: Global Literary Traditions
+        TOPICS: Epic Poetry & Mythology | Drama & Tragedy | Modernist & Post-Colonial Fiction | Literary Devices & Symbolism
+        WORKSHEETS: [WS] Character Arc & Theme Matrix | [WS] Poetic Meter & Scansion Guide
+      COURSE: Secondary World Language Acquisition (CEFR A1–B1)
+        TOPICS: Phonetics & Pronunciation | Core Vocabulary & Verb Conjugation | Conversational Dialogue | Cultural Idioms
+        WORKSHEETS: [WS] Tense Conjugation Drill | [WS] Reading Comprehension & Translation Passage
+  SECTOR 1.4: HUMANITIES & SOCIAL STUDIES
+    DIVISION 1.4.1: World History & Geography
+      COURSE: Ancient to Modern World History
+        TOPICS: River Valley Civilizations | Classical Empires | Industrial Revolution | World Wars & Decolonization | Cold War Geopolitics
+        WORKSHEETS: [WS] Primary Source Document Analysis | [WS] Historical Cause-and-Effect Timeline
+      COURSE: Physical & Human Geography
+        TOPICS: Cartography & GIS Basics | Climate Zones & Biomes | Population Demographics & Migration | Urbanization & Trade Routes
+        WORKSHEETS: [WS] Topographic Map Reading Lab | [WS] Population Pyramid Interpretation
+    DIVISION 1.4.2: Civics, Government & Introductory Economics
+      COURSE: Comparative Government & Law Basics
+        TOPICS: Constitutional Frameworks | Separation of Powers | Electoral Systems | Human Rights & International Organizations
+        WORKSHEETS: [WS] Branches of Government Checks & Balances | [WS] Case Study on Civic Rights
+      COURSE: Micro & Macro Economics Foundations [Cross-Link: Business]
+        TOPICS: Scarcity & Opportunity Cost | Supply, Demand & Equilibrium | GDP, Inflation & Unemployment | Fiscal vs. Monetary Policy
+        WORKSHEETS: [WS] Supply-Demand Curve Shift Exercise | [WS] National GDP Component Breakdown
+  SECTOR 1.5: DIGITAL LITERACY & COMPUTING
+    DIVISION 1.5.1: Computer Science & Programming Fundamentals
+      COURSE: Computational Thinking & Python Basics
+        TOPICS: Binary & Hexadecimal Logic | Variables, Loops & Conditionals | Functions & Data Structures (Lists/Dictionaries) | Basic Algorithms
+        WORKSHEETS: [WS] Flowchart & Pseudocode Logic Puzzle | [WS] Python Debugging & Loop Trace
+    DIVISION 1.5.2: Digital Citizenship, Data & Cybersecurity
+      COURSE: Information Security & Data Literacy
+        TOPICS: Encryption & Password Hygiene | Phishing & Social Engineering | Spreadsheet Data Modeling | Intellectual Property & AI Ethics
+        WORKSHEETS: [WS] Spreadsheet Pivot & Formula Lab | [WS] Digital Threat Assessment Checklist
+  SECTOR 1.6: CREATIVE ARTS & DESIGN
+    DIVISION 1.6.1: Visual Arts & Graphic Design
+      COURSE: Art Foundations, Color Theory & Digital Design
+        TOPICS: Perspective & Proportion | Color Harmonies & Contrast | Art History Movements | Typography & Layout Composition
+        WORKSHEETS: [WS] Two-Point Perspective Grid Sketch | [WS] Brand Layout & Color Palette Critique
+    DIVISION 1.6.2: Performing Arts (Music & Theatre)
+      COURSE: Music Theory & Dramatic Arts
+        TOPICS: Musical Notation, Scales & Chords | Rhythm & Sight-Reading | Script Analysis & Stagecraft | Acting & Vocal Projection
+        WORKSHEETS: [WS] Key Signature & Interval Identification | [WS] Monologue Beat & Subtext Breakdown
+  SECTOR 1.7: PHYSICAL HEALTH & LIFE SKILLS
+    DIVISION 1.7.1: Health, Nutrition & Physical Education
+      COURSE: Human Wellness, Kinesiology & Nutrition
+        TOPICS: Macronutrients & Micronutrients | Cardiovascular & Muscular Fitness | Mental Health & Stress Regulation | First Aid & CPR
+        WORKSHEETS: [WS] Daily Caloric & Macro Balance Log | [WS] Heart Rate Zone Training Plan
+    DIVISION 1.7.2: Personal Finance & Vocational Literacy
+      COURSE: Practical Bookkeeping, Banking & Taxation [Cross-Link: Accounting]
+        TOPICS: Personal Income & Expense Ledgers | Simple vs. Compound Interest | Credit Scores & Loans | Income Tax Filing Basics
+        WORKSHEETS: [WS] Zero-Based Monthly Budget Sheet | [WS] Loan Amortization & APR Comparison
+TIER 2: COLLEGE LEVEL (Disciplinary Specialization & Professional Mastery)
+  SECTOR 2.1: NATURAL SCIENCES, MATHEMATICS & STATISTICS
+    DIVISION 2.1.1: Pure & Applied Mathematics
+      COURSE: Multivariable Calculus & Differential Equations
+        TOPICS: Partial Derivatives | Multiple Integrals | Vector Calculus (Stokes' & Divergence Theorems) | Ordinary Differential Equations (ODEs)
+        WORKSHEETS: [WS] Jacobian Determinant Transformation | [WS] Second-Order Linear ODE Solver
+      COURSE: Abstract Algebra & Real Analysis
+        TOPICS: Group, Ring & Field Theory | Epsilon-Delta Proofs | Sequences, Metric Spaces & Topology | Lebesgue Integration
+        WORKSHEETS: [WS] Group Isomorphism Proof Set | [WS] Uniform Convergence Verification
+    DIVISION 2.1.2: Theoretical & Experimental Physics
+      COURSE: Classical Mechanics & Electrodynamics [Physics: Pure Science Track]
+        TOPICS: Lagrangian & Hamiltonian Mechanics | Maxwell’s Equations in Vacuum & Matter | Electromagnetic Wave Propagation | Special Relativity
+        WORKSHEETS: [WS] Euler-Lagrange Equation Derivation | [WS] Waveguide Boundary Condition Set
+      COURSE: Introductory Quantum Mechanics & Thermodynamics
+        TOPICS: Schrödinger Equation | Wave-Particle Duality | Statistical Ensembles | Entropy & Laws of Thermodynamics
+        WORKSHEETS: [WS] 1D Infinite Potential Well Eigenvalues | [WS] Partition Function Calculation
+    DIVISION 2.1.3: Chemical Sciences
+      COURSE: Organic & Physical Chemistry
+        TOPICS: Reaction Mechanisms (SN1, SN2, E1, E2) | Stereochemistry | Spectroscopy (NMR, IR, Mass Spec) | Chemical Kinetics & Quantum Chemistry
+        WORKSHEETS: [WS] Multi-Step Organic Synthesis Pathway | [WS] NMR Spectrum Structure Elucidation
+    DIVISION 2.1.4: Biological & Earth Sciences
+      COURSE: Genetics, Microbiology & Biochemistry
+        TOPICS: Metabolic Pathways (Glycolysis, Krebs Cycle) | Enzyme Kinetics (Michaelis-Menten) | Gene Regulation & Operons | Microbial Pathogenesis
+        WORKSHEETS: [WS] Lineweaver-Burk Plot Analysis | [WS] Bacterial Operon Mutation Prediction
+      COURSE: Structural Geology, Geophysics & Oceanography
+        TOPICS: Mineralogy & Petrology | Seismology & Earth Interior | Paleoclimatology | Marine Biogeochemical Cycles
+        WORKSHEETS: [WS] Geologic Cross-Section Fault Interpretation | [WS] Ocean Thermohaline Circulation Model
+  SECTOR 2.2: ENGINEERING, MANUFACTURING & CONSTRUCTION
+    DIVISION 2.2.1: Mechanical & Aerospace Engineering
+      COURSE: Engineering Physics: Thermodynamics & Fluid Mechanics [Physics: Applied Track]
+        TOPICS: Rankine, Brayton & Otto Power Cycles | Heat Exchangers | Navier-Stokes Equations | Boundary Layer Theory & Aerodynamics
+        WORKSHEETS: [WS] Gas Turbine Thermal Efficiency Audit | [WS] Airfoil Lift-to-Drag Reynolds Number Lab
+      COURSE: Solid Mechanics, Dynamics & Machine Design
+        TOPICS: Stress-Strain Tensors | Finite Element Analysis (FEA) Basics | Kinematics of Machinery | Control Systems & Vibrations
+        WORKSHEETS: [WS] Mohr’s Circle Principal Stress Solver | [WS] Gear Train Torque & Fatigue Design
+    DIVISION 2.2.2: Electrical & Electronic Engineering
+      COURSE: Circuit Analysis, Signal Processing & Power Systems [Physics: EM Track]
+        TOPICS: AC/DC Network Theorems | Fourier & Laplace Transforms | Semiconductor Devices (MOSFETs, BJTs) | Three-Phase Power Grids
+        WORKSHEETS: [WS] Bode Plot Frequency Response Lab | [WS] Three-Phase Transformer Load Flow Sheet
+    DIVISION 2.2.3: Civil, Structural & Environmental Engineering
+      COURSE: Structural Analysis, Geotechnics & Hydraulics
+        TOPICS: Reinforced Concrete & Steel Design | Soil Mechanics & Foundation Engineering | Open-Channel Hydraulics | Transportation Systems
+        WORKSHEETS: [WS] Reinforced Beam Load-Bearing Calculation | [WS] Slope Stability & Retaining Wall Audit
+    DIVISION 2.2.4: Chemical & Materials Engineering
+      COURSE: Transport Phenomena & Chemical Reactor Design
+        TOPICS: Mass, Heat & Momentum Transfer | Distillation & Separation Processes | CSTR & PFR Reactor Kinetics | Polymer & Metallurgy Science
+        WORKSHEETS: [WS] McCabe-Thiele Distillation Tray Design | [WS] Reactor Residence Time Distribution
+    DIVISION 2.2.5: Architecture & Urban Planning
+      COURSE: Architectural Design, Building Systems & Urbanism
+        TOPICS: Spatial Composition & CAD/BIM | Sustainable Building & HVAC Integration | Zoning Laws & Land Use | History of Built Environment
+        WORKSHEETS: [WS] Passive Solar Building Orientation Audit | [WS] Urban Density & Transit Corridor Plan
+  SECTOR 2.3: INFORMATION & COMMUNICATION TECHNOLOGIES (ICTs)
+    DIVISION 2.3.1: Computer Science & Software Engineering
+      COURSE: Data Structures, Algorithms & Operating Systems
+        TOPICS: Big-O Complexity | Trees, Graphs & Hash Tables | Dynamic Programming | Concurrency, Memory Management & File Systems
+        WORKSHEETS: [WS] Dijkstra & A* Pathfinding Optimization | [WS] Deadlock & Thread Synchronization Lab
+      COURSE: Software Architecture, Databases & Distributed Systems
+        TOPICS: Relational Databases & SQL | NoSQL & CAP Theorem | Microservices & REST/GraphQL APIs | CI/CD & DevOps Pipelines
+        WORKSHEETS: [WS] Database Normalization (3NF) Schema | [WS] Distributed Consensus (Raft) Fault Simulation
+    DIVISION 2.3.2: Artificial Intelligence & Data Science
+      COURSE: Machine Learning & Statistical Data Mining [Cross-Link: Statistics]
+        TOPICS: Supervised vs. Unsupervised Learning | Regression, SVMs & Random Forests | Neural Networks & Backpropagation | Feature Engineering
+        WORKSHEETS: [WS] Confusion Matrix & ROC-AUC Evaluation | [WS] Gradient Descent Hyperparameter Tuning
+    DIVISION 2.3.3: Cybersecurity & Network Engineering
+      COURSE: Network Protocols, Cryptography & Ethical Hacking
+        TOPICS: OSI/TCP-IP Stack | Asymmetric Cryptography (RSA/ECC) & TLS | Penetration Testing & Vulnerability Assessment | Zero-Trust Architecture
+        WORKSHEETS: [WS] Wireshark Packet Capture Forensics | [WS] Public-Key Infrastructure (PKI) Handshake Audit
+  SECTOR 2.4: HEALTH & MEDICAL SCIENCES
+    DIVISION 2.4.1: Medicine & Clinical Surgery
+      COURSE: Human Anatomy, Physiology & Pathology
+        TOPICS: Systemic Gross Anatomy | Neuroanatomy | Cellular Injury & Inflammation | Cardiovascular, Respiratory & Renal Pathophysiology
+        WORKSHEETS: [WS] Clinical Case Differential Diagnosis | [WS] ECG & Arterial Blood Gas (ABG) Interpretation
+      COURSE: Internal Medicine & Surgical Principles
+        TOPICS: Physical Examination & History Taking | Aseptic Technique & Perioperative Care | Infectious Diseases | Emergency & Trauma Triage
+        WORKSHEETS: [WS] Trauma ABCDE Protocol Simulation | [WS] Antimicrobial Stewardship Selection Chart
+    DIVISION 2.4.2: Pharmacy & Pharmacology
+      COURSE: Pharmacokinetics, Pharmacodynamics & Medicinal Chemistry
+        TOPICS: ADME (Absorption, Distribution, Metabolism, Excretion) | Receptor-Ligand Binding | Drug-Drug Interactions | Toxicology
+        WORKSHEETS: [WS] Half-Life & Steady-State Dosing Calculator | [WS] Cytochrome P450 Interaction Matrix
+    DIVISION 2.4.3: Nursing, Dentistry & Allied Health
+      COURSE: Clinical Nursing Care, Oral Pathology & Rehabilitation
+        TOPICS: Patient Care Plans & Triage | Dental Cariology & Periodontics | Musculoskeletal Physiotherapy | Medical Laboratory Diagnostics
+        WORKSHEETS: [WS] Nursing Care Plan (NANDA) Formulation | [WS] Complete Blood Count (CBC) & Panel Audit
+    DIVISION 2.4.4: Public Health & Epidemiology
+      COURSE: Biostatistics, Epidemiology & Health Policy [Cross-Link: Statistics]
+        TOPICS: Incidence, Prevalence & Odds Ratios | Cohort & Case-Control Studies | Outbreak Investigation | Global Health Systems
+        WORKSHEETS: [WS] Epidemic Curve & R0 Reproduction Calculation | [WS] Randomized Controlled Trial (RCT) Bias Audit
+  SECTOR 2.5: BUSINESS, FINANCE & ADMINISTRATION
+    DIVISION 2.5.1: Accounting & Bookkeeping
+      COURSE: Financial Accounting & Reporting Standards (IFRS/GAAP)
+        TOPICS: Double-Entry Bookkeeping & Accrual Basis | General Ledger & Trial Balance | Balance Sheet, Income & Cash Flow Statements | Asset Depreciation
+        WORKSHEETS: [WS] Full-Cycle Journal to Trial Balance Lab | [WS] IFRS Revenue Recognition & Depreciation Schedule
+      COURSE: Managerial Accounting, Costing & Auditing
+        TOPICS: Activity-Based Costing (ABC) | Cost-Volume-Profit (CVP) & Break-Even | Variance Analysis | Internal Controls & Forensic Auditing
+        WORKSHEETS: [WS] Manufacturing Overhead & Break-Even Sheet | [WS] Audit Risk & Materiality Assessment
+    DIVISION 2.5.2: Corporate Finance, Banking & Investments
+      COURSE: Corporate Valuation, Capital Markets & Portfolio Theory
+        TOPICS: Time Value of Money (NPV/IRR) | Discounted Cash Flow (DCF) Modeling | CAPM & Modern Portfolio Theory | Fixed Income & Derivatives
+        WORKSHEETS: [WS] 5-Year DCF Enterprise Valuation Model | [WS] Efficient Frontier & Sharpe Ratio Calculator
+    DIVISION 2.5.3: Economics (Micro, Macro & Econometrics)
+      COURSE: Microeconomic Theory, Macroeconomics & Econometrics
+        TOPICS: Consumer Utility & Game Theory | Oligopoly & Market Failures | IS-LM & Mundell-Fleming Models | Regression & Time-Series Econometrics
+        WORKSHEETS: [WS] Nash Equilibrium Payoff Matrix Solver | [WS] OLS Regression & Heteroskedasticity Test
+    DIVISION 2.5.4: Management, Marketing & Supply Chain
+      COURSE: Strategic Management, Consumer Behavior & Operations
+        TOPICS: Organizational Behavior & Leadership | Competitive Strategy (Porter's Five Forces) | Digital Marketing & Brand Analytics | Lean & Six Sigma Logistics
+        WORKSHEETS: [WS] SWOT & Five Forces Industry Audit | [WS] Economic Order Quantity (EOQ) Inventory Lab
+  SECTOR 2.6: LAW, GOVERNANCE & PUBLIC POLICY
+    DIVISION 2.6.1: Commercial, Corporate & Tax Law
+      COURSE: Contracts, Corporate Governance & Legal Accounting [Cross-Link: Accounting]
+        TOPICS: Contract Formation & Breach | Fiduciary Duties & Mergers | Corporate Tax Law & Insolvency | Intellectual Property & Antitrust
+        WORKSHEETS: [WS] Commercial Contract Clause Risk Review | [WS] Corporate Tax Liability & Trust Audit
+    DIVISION 2.6.2: Constitutional, Administrative & Criminal Law
+      COURSE: Jurisprudence, Criminal Procedure & Constitutional Rights
+        TOPICS: Statutory Interpretation | Mens Rea & Actus Reus | Rules of Evidence & Due Process | Judicial Review & Administrative Agencies
+        WORKSHEETS: [WS] IRAC Legal Case Brief Exercise | [WS] Evidentiary Admissibility Checklist
+    DIVISION 2.6.3: International Law, Diplomacy & Public Policy
+      COURSE: Public International Law & Policy Analysis
+        TOPICS: Treaties & Sovereign Immunity | International Humanitarian & Trade Law (WTO) | Foreign Policy Analysis | Public Budgeting & Regulatory Impact
+        WORKSHEETS: [WS] International Treaty Dispute Brief | [WS] Regulatory Cost-Benefit Policy Memo
+  SECTOR 2.7: SOCIAL & BEHAVIORAL SCIENCES
+    DIVISION 2.7.1: Psychology & Cognitive Science
+      COURSE: Developmental, Social & Clinical Psychology
+        TOPICS: Neurobiology of Behavior | Cognitive Biases & Heuristics | Psychopathology (DSM/ICD) | Experimental Research Design
+        WORKSHEETS: [WS] Experimental Variable & Control Design | [WS] Cognitive Bias Identification Case Study
+    DIVISION 2.7.2: Sociology, Anthropology & Criminology
+      COURSE: Social Stratification, Cultural Anthropology & Penology
+        TOPICS: Social Institutions & Class Theory | Ethnographic Field Methods | Theories of Deviance & Crime | Quantitative & Qualitative Social Research
+        WORKSHEETS: [WS] Ethnographic Field Note Coding | [WS] Demographic Inequality Regression Analysis
+    DIVISION 2.7.3: Communication, Media & Information Science
+      COURSE: Journalism Ethics, Media Theory & Digital Rhetoric
+        TOPICS: Investigative Reporting & Fact-Checking | Mass Communication Models | Political Economy of Media | Archival & Library Information Systems
+        WORKSHEETS: [WS] Source Verification & Editorial Audit | [WS] Media Framing Content Analysis
+  SECTOR 2.8: ARTS & HUMANITIES
+    DIVISION 2.8.1: Philosophy & Applied Ethics
+      COURSE: Epistemology, Metaphysics & Normative Ethics
+        TOPICS: Formal Symbolic Logic | Utilitarianism, Deontology & Virtue Ethics | Philosophy of Science | Bioethics & Business Ethics [Cross-Links]
+        WORKSHEETS: [WS] Propositional Logic Truth Table | [WS] Ethical Framework Dilemma Matrix
+    DIVISION 2.8.2: History, Archaeology & Area Studies
+      COURSE: Historiography & Archaeological Field Methods
+        TOPICS: Archival Research & Historiographical Schools | Stratigraphy & Radiocarbon Dating | Economic & Diplomatic History | Cultural Heritage
+        WORKSHEETS: [WS] Historiographical Bias Comparison | [WS] Archaeological Site Stratigraphy Log
+    DIVISION 2.8.3: Linguistics & Comparative Literature
+      COURSE: Phonology, Syntax, Semantics & Literary Theory
+        TOPICS: Morphology & Transformational Grammar | Sociolinguistics | Post-Structuralism & Post-Colonial Theory | Translation Studies
+        WORKSHEETS: [WS] Syntax Parse Tree Construction | [WS] Critical Theory Textual Deconstruction
+    DIVISION 2.8.4: Fine Arts, Musicology & Performing Arts
+      COURSE: Studio Practice, Composition & Performance Direction
+        TOPICS: Counterpoint & Orchestration | Sculpture, Painting & Curatorial Practice | Directing & Dramaturgy | Acoustic & Digital Sound Production
+        WORKSHEETS: [WS] Four-Part Harmony Voice Leading | [WS] Exhibition Curatorial Proposal
+  SECTOR 2.9: AGRICULTURE, ENVIRONMENT & VETERINARY
+    DIVISION 2.9.1: Agronomy, Soil & Crop Science
+      COURSE: Plant Physiology, Soil Fertility & Sustainable Agriculture
+        TOPICS: Soil Chemistry & Nutrient Cycling | Plant Breeding & Genetics | Integrated Pest Management | Precision Irrigation & Hydroponics
+        WORKSHEETS: [WS] Soil NPK Fertilizer Formulation Sheet | [WS] Crop Rotation & Yield Projection
+    DIVISION 2.9.2: Animal Science & Veterinary Medicine
+      COURSE: Comparative Veterinary Anatomy, Nutrition & Pathology
+        TOPICS: Ruminant & Monogastric Physiology | Livestock Genetics | Zoonotic Diseases | Veterinary Pharmacology & Surgery
+        WORKSHEETS: [WS] Livestock Feed Ration Balancing | [WS] Zoonotic Outbreak Biosecurity Protocol
+    DIVISION 2.9.3: Environmental Science, Forestry & Food Science
+      COURSE: Conservation Biology, Hydrology & Food Processing
+        TOPICS: Environmental Impact Assessment (EIA) | Watershed & Forest Management | Food Microbiology & HACCP Safety | Waste & Circular Systems
+        WORKSHEETS: [WS] Environmental Impact Assessment Matrix | [WS] HACCP Food Safety Critical Control Log
+  SECTOR 2.10: EDUCATION & HUMAN SERVICES
+    DIVISION 2.10.1: Pedagogy, Curriculum & Educational Psychology
+      COURSE: Instructional Design, Assessment & Cognitive Development
+        TOPICS: Learning Theories (Constructivism, Behaviorism) | Bloom’s Taxonomy & Curriculum Mapping | Psychometrics & Testing | Special Needs Inclusion
+        WORKSHEETS: [WS] Bloom’s Taxonomy Rubric Builder | [WS] Standardized Test Reliability Analysis
+    DIVISION 2.10.2: Social Work, Hospitality & Aviation/Logistics
+      COURSE: Clinical Social Work, Tourism Management & Air/Maritime Operations
+        TOPICS: Trauma-Informed Case Management | Global Hospitality Economics | Aviation Meteorology & Navigation | Maritime & Supply Logistics
+        WORKSHEETS: [WS] Biopsychosocial Client Assessment | [WS] Flight Dispatch Fuel & Weight Balance
+TIER 3: ADVANCED LEARNING (Frontier Research, Synthesis & Global Complexity)
+  SECTOR 3.1: COMPUTATIONAL INTELLIGENCE & AUTONOMOUS SYSTEMS
+    DIVISION 3.1.1: Frontier AI & Neural Architectures
+      COURSE: Foundation Models, Multimodal Learning & Alignment
+        TOPICS: Transformer Scaling Laws | Diffusion & Generative Models | Reinforcement Learning from Human Feedback (RLHF) | Mechanistic Interpretability
+        WORKSHEETS: [WS] Self-Attention Tensor Shape Audit | [WS] Model Alignment & Reward Hacking Stress Test
+    DIVISION 3.1.2: Quantum Computing & Information
+      COURSE: Quantum Algorithms, Error Correction & Hardware
+        TOPICS: Qubits, Superposition & Entanglement | Shor’s & Grover’s Algorithms | Quantum Error Correction (Surface Codes) | Topological Qubits
+        WORKSHEETS: [WS] Quantum Gate Circuit Matrix Calculation | [WS] Decoherence & Noise Threshold Simulation
+    DIVISION 3.1.3: Autonomous Robotics & Embodied AI
+      COURSE: SLAM, Swarm Intelligence & Soft Robotics
+        TOPICS: Simultaneous Localization and Mapping (SLAM) | Sensor Fusion (LiDAR/Vision) | Multi-Agent Swarm Coordination | Bio-Inspired Actuators
+        WORKSHEETS: [WS] Kalman Filter State Estimation Lab | [WS] Swarm Consensus Trajectory Model
+  SECTOR 3.2: BIOMEDICAL FRONTIERS & LIFE ENGINEERING
+    DIVISION 3.2.1: Genomics, Gene Editing & Synthetic Biology
+      COURSE: CRISPR Therapeutics & De Novo Genetic Circuit Design
+        TOPICS: CRISPR-Cas9/Cas13 Prime Editing | Epigenomics & Single-Cell Sequencing | Minimal Genomes & Xenobiology | Metabolic Pathway Engineering
+        WORKSHEETS: [WS] Guide RNA Off-Target Prediction Audit | [WS] Genetic Toggle Switch ODE Modeling
+    DIVISION 3.2.2: Computational Neuroscience & Brain-Computer Interfaces
+      COURSE: Neural Decoding, Connectomics & Neuroprosthetics
+        TOPICS: Whole-Brain Connectome Mapping | Spike Train Decoding Algorithms | Invasive/Non-Invasive BCIs | Neuromorphic Computing
+        WORKSHEETS: [WS] Motor Cortex Spike Decoding Lab | [WS] Hodgkin-Huxley Neuron Firing Simulation
+    DIVISION 3.2.3: Regenerative Medicine & Precision Pharmacology
+      COURSE: Organoids, Stem Cell Engineering & AI Drug Discovery
+        TOPICS: Induced Pluripotent Stem Cells (iPSCs) | 3D Bioprinting | AlphaFold Protein Structure Prediction | mRNA & Nanoparticle Delivery
+        WORKSHEETS: [WS] Molecular Docking Binding Affinity Lab | [WS] Bioreactor Tissue Scaffold Growth Log
+  SECTOR 3.3: PLANETARY SYSTEMS & SUSTAINABILITY SCIENCE
+    DIVISION 3.3.1: Earth System & Climate Modeling
+      COURSE: Coupled Atmosphere-Ocean General Circulation Models
+        TOPICS: Radiative Forcing & Tipping Points | Paleoclimate Proxy Reconstruction | Carbon Cycle Feedbacks | Extreme Weather Attribution
+        WORKSHEETS: [WS] Climate Sensitivity Radiative Balance | [WS] Tipping Point Bifurcation Analysis
+    DIVISION 3.3.2: Next-Gen Energy, Geoengineering & Space Systems
+      COURSE: Nuclear Fusion, Carbon Capture & Astrodynamics
+        TOPICS: Magnetic Confinement Fusion (Tokamaks) | Direct Air Carbon Capture (DAC) | Solar Radiation Management | Orbital Mechanics & In-Situ Resource Utilization
+        WORKSHEETS: [WS] Lawson Criterion Plasma Fusion Audit | [WS] Hohmann Transfer & Delta-V Budget
+  SECTOR 3.4: ADVANCED PHYSICAL & MATERIAL SCIENCES
+    DIVISION 3.4.1: Quantum Matter, Nanotechnology & Photonics
+      COURSE: Condensed Matter Physics, Metamaterials & Plasmonics [Physics: Frontier Track]
+        TOPICS: Topological Insulators | High-Temperature Superconductivity | 2D Materials (Graphene/TMDs) | Quantum Optics & Metamaterial Cloaking
+        WORKSHEETS: [WS] Brillouin Zone Band Structure Solver | [WS] Metamaterial Negative Refractive Index Lab
+    DIVISION 3.4.2: High-Energy Physics, Astrophysics & Cosmology
+      COURSE: Quantum Field Theory, General Relativity & Dark Matter
+        TOPICS: Standard Model & Feynman Diagrams | Black Hole Thermodynamics & Gravitational Waves | Cosmic Microwave Background | Dark Energy Models
+        WORKSHEETS: [WS] Feynman Amplitude Scattering Calculation | [WS] Friedmann Equation Cosmological Expansion
+  SECTOR 3.5: GLOBAL SYSTEMS, GOVERNANCE & GEOPOLITICS
+    DIVISION 3.5.1: Algorithmic Governance & Global Security
+      COURSE: AI Regulation, Cyberwarfare & Geoeconomics
+        TOPICS: Compute Governance & International AI Treaties | Sovereign Digital Currencies (CBDCs) | Asymmetric Cyber Deterrence | Space & Deep-Sea Law
+        WORKSHEETS: [WS] Cross-Border AI Regulatory Compliance Matrix | [WS] Geopolitical Supply Chain Chokepoint Audit
+  SECTOR 3.6: COGNITIVE SCIENCE & HUMAN POTENTIAL
+    DIVISION 3.6.1: Consciousness Studies, Neuro-Education & Behavioral Decision Theory
+      COURSE: Predictive Processing, Cognitive Enhancement & Neuroplasticity
+        TOPICS: Integrated Information Theory (IIT) & Global Workspace | Spaced Repetition & Memory Consolidation | Brain Stimulation & Nootropics | Bounded Rationality
+        WORKSHEETS: [WS] Bayesian Predictive Coding Model | [WS] Cognitive Load & Retention Curve Optimization
+  SECTOR 3.7: COMPLEX NETWORKS & QUANTITATIVE MODELING
+    DIVISION 3.7.1: Quantitative Finance, Stochastic Calculus & Systemic Risk
+      COURSE: Stochastic Differential Equations & Financial Contagion [Finance/Math Track]
+        TOPICS: Brownian Motion & Itô’s Lemma | Volatility Surfaces & Exotic Derivatives | High-Frequency Market Microstructure | Interbank Network Contagion
+        WORKSHEETS: [WS] Monte Carlo Exotic Option Pricer | [WS] Financial Network Cascade Stress Test
+    DIVISION 3.7.2: Systems Biology, Chaos Theory & Operations Research
+      COURSE: Nonlinear Dynamics, Graph Theory & Multi-Scale Epidemiology
+        TOPICS: Strange Attractors & Lyapunov Exponents | Scale-Free & Small-World Networks | Agent-Based Pandemic Modeling | Stochastic Optimization
+        WORKSHEETS: [WS] Network Centrality & Percolation Threshold | [WS] Agent-Based Epidemic Intervention Model
+  SECTOR 3.8: TRANSDISCIPLINARY CULTURE, ETHICS & FUTURISM
+    DIVISION 3.8.1: Bioethics, Tech Ethics & Existential Risk Studies
+      COURSE: Long-Term Civilization Resilience & Computational Humanities [Ethics Track]
+        TOPICS: Moral Status of Digital Minds | Germline Editing Ethics | Existential Risk (X-Risk) Forecasting | Cultural Evolution & Cliodynamics
+        WORKSHEETS: [WS] Superforecasting Calibration & Brier Score Lab | [WS] Emerging Tech Governance Impact Assessment

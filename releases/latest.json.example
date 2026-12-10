@@ -1,0 +1,13 @@
+{
+  "version": "[e.g. 0.2.0]",
+  "versionCode": 0,
+  "releaseDate": "[YYYY-MM-DD]",
+  "file": "[cli-0.2.0.apk]",
+  "sizeBytes": 0,
+  "sha256": "[64 lowercase hex characters]",
+  "minAndroid": "[e.g. Android 7.0 (API 24), read from the built APK]",
+  "signingCertSha256": "[AA:BB:...: 32 colon-separated bytes]",
+  "signed": true,
+  "verification": "[how it was verified, e.g. apksigner verify --print-certs output date]",
+  "notes": ["[short bullet]"]
+}

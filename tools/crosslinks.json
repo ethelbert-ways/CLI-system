@@ -1,0 +1,21 @@
+{
+  "_source": "Transcribed from the 'How Cross-Disciplinary Overlaps Work in Your CLI' section of the user's master map. Division codes only; nothing added.",
+  "groups": [
+    { "id": "physics", "name": "Physics", "divisions": [
+      { "code": "1.2.3", "as": "General Mechanics & Waves", "role": "foundational intuition" },
+      { "code": "2.1.2", "as": "Lagrangian & Quantum Mechanics", "role": "pure theoretical derivation" },
+      { "code": "2.2.1", "as": "Thermodynamics & Fluids", "role": "applied to engines and airfoils" },
+      { "code": "2.2.2", "as": "Electromagnetism", "role": "applied to power grids" },
+      { "code": "3.4.1", "as": "Condensed Matter & Metamaterials", "role": "quantum manipulation of matter" } ] },
+    { "id": "accounting-finance", "name": "Accounting & Finance", "divisions": [
+      { "code": "1.7.2", "as": "Personal Bookkeeping & Budgeting", "role": "life skills" },
+      { "code": "2.5.1", "as": "IFRS/GAAP Financial & Cost Accounting", "role": "corporate ledger mastery" },
+      { "code": "2.6.1", "as": "Legal Accounting & Taxation Law", "role": "compliance, fiduciary trusts and forensic law" },
+      { "code": "3.7.1", "as": "Stochastic Calculus & Systemic Risk", "role": "quantitative market engineering" } ] },
+    { "id": "statistics-data", "name": "Statistics & Data", "divisions": [
+      { "code": "1.1.3", "as": "Introductory Probability & Bell Curves", "role": "foundations" },
+      { "code": "2.3.2", "as": "Machine Learning & Statistical Data Mining", "role": "applied to data" },
+      { "code": "2.4.4", "as": "Biostatistics & Epidemiology", "role": "applied to health" },
+      { "code": "2.5.3", "as": "Econometrics", "role": "applied to economics" } ] }
+  ]
+}

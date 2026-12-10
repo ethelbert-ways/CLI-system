@@ -35,6 +35,15 @@
   CLI.addElements = adder('elements');
   CLI.addBranches = adder('branches');
 
+  /* master knowledge graph (generated data/taxonomy.js), optional deeper "High" material per lesson,
+     and human review records (empty until a reviewer signs something off). */
+  CLI.taxonomy = null;
+  CLI.setTaxonomy = function (t) { CLI.taxonomy = t; };
+  CLI.high = {};
+  CLI.addHigh = function (arr) { for (var i = 0; i < arr.length; i++) CLI.high[arr[i].id] = arr[i]; };
+  CLI.reviews = {};
+  CLI.addReviews = function (o) { for (var k in o) CLI.reviews[k] = o[k]; };
+
   /* ---- shared helpers (safe storage, toast, handoff between views) ---- */
   CLI.views = CLI.views || {};
   CLI.store = {

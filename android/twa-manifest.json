@@ -1,0 +1,29 @@
+{
+  "packageId": "[ANDROID PACKAGE NAME e.g. a reverse-domain id you own]",
+  "host": "[PRODUCTION DOMAIN e.g. cli.example.com, without https://]",
+  "name": "CLI — Cognitive Learning Interface",
+  "launcherName": "CLI",
+  "display": "standalone",
+  "orientation": "default",
+  "themeColor": "#1d7480",
+  "themeColorDark": "#0e171c",
+  "navigationColor": "#1d7480",
+  "navigationColorDark": "#0e171c",
+  "backgroundColor": "#f3f6f7",
+  "startUrl": "/?source=twa",
+  "iconUrl": "https://[PRODUCTION DOMAIN]/icons/icon-512.png",
+  "maskableIconUrl": "https://[PRODUCTION DOMAIN]/icons/maskable-512.png",
+  "webManifestUrl": "https://[PRODUCTION DOMAIN]/site.webmanifest",
+  "splashScreenFadeOutDuration": 300,
+  "appVersionName": "0.2.0",
+  "appVersion": "1",
+  "fallbackType": "customtabs",
+  "enableNotifications": false,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "signingKey": {
+    "path": "[ABSOLUTE PATH TO YOUR KEYSTORE FILE, kept OUTSIDE this repository]",
+    "alias": "[YOUR KEY ALIAS]"
+  },
+  "_comment": "TEMPLATE ONLY. Every [BRACKETED] value is a placeholder the owner must replace before running `bubblewrap init/build`. No keystore or password belongs in this file or in this repository. minSdkVersion is intentionally not set: Bubblewrap's own default applies until the owner decides otherwise (see MOBILE-RELEASE-GUIDE.md)."
+}
